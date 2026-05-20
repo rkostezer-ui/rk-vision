@@ -3655,4 +3655,19 @@ body.site-theme .services-preview .service-card--automation .service-description
         margin-right: auto !important;
         text-align: center !important;
     }
+
+    /* Mobile-Fix: erste Dienstleistungsbox gleich breit wie die restlichen Boxen */
+    body.site-theme .services-preview .service-card--automation {
+        display: block !important;
+        width: 100% !important;
+        max-width: none !important;
+        min-width: 0 !important;
+        align-self: stretch !important;
+    }
+
+    body.site-theme .services-preview .service-card--automation .service-content {
+        display: block !important;
+        width: 100% !important;
+        max-width: none !important;
+    }
 }
