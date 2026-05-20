@@ -3286,6 +3286,17 @@ body.site-theme .wil-contact-band {
 
 body.site-theme .services-preview .service-card .service-title {
     text-align: center;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    width: 100% !important;
+}
+
+body.site-theme .services-preview .service-card--automation .service-title {
+    text-align: center !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
 }
 
 /* Einheitlicher Hintergrundverlauf für alle Haupt-Sektionen */
@@ -3590,84 +3601,35 @@ body.site-theme .wil-cta-wrap .cta-button {
     }
 }
 
-/* ===== FINAL FIX: Home-Dienstleistungen einheitlich + Titel Box 1 mittig ===== */
-body.site-theme .services-preview .service-card,
-body.site-theme .services-preview .service-card--automation,
-body.site-theme .services-preview .service-card--planung,
-body.site-theme .services-preview .service-card--engineering {
+/* ===== FINAL FIX: Home-Dienstleistungen einheitlich ===== */
+body.site-theme .services-preview .service-card {
     background: linear-gradient(90deg, #161a1f 0%, #1f242c 50%, #15191e 100%) !important;
     border: 1px solid rgba(255, 235, 210, 0.4) !important;
     border-radius: 16px;
     box-shadow: 0 12px 24px rgba(74, 53, 34, 0.18);
 }
 
-body.site-theme .services-preview .service-card:hover,
-body.site-theme .services-preview .service-card--automation:hover,
-body.site-theme .services-preview .service-card--planung:hover,
-body.site-theme .services-preview .service-card--engineering:hover {
+body.site-theme .services-preview .service-card:hover {
     background: linear-gradient(90deg, #1a1f25 0%, #252b33 50%, #191e24 100%) !important;
     border-color: rgba(255, 241, 223, 0.75) !important;
     box-shadow: 0 16px 28px rgba(74, 53, 34, 0.24);
 }
 
-body.site-theme .services-preview .service-card--automation .service-content {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
-    margin: 0 auto;
-    text-align: center;
-}
-
-body.site-theme .services-preview .service-card--automation {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-body.site-theme .services-preview .service-card--automation .service-title,
-body.site-theme .services-preview .service-card--automation .service-description {
-    width: 100%;
-    margin-left: auto;
-    margin-right: auto;
-    text-align: center;
-}
-
-body.site-theme .services-preview .service-card--automation .service-icon,
-body.site-theme .services-preview .service-card--automation .service-title,
-body.site-theme .services-preview .service-card--automation .service-description {
-    position: static !important;
-    left: auto !important;
-    right: auto !important;
-    transform: none !important;
-}
-
 @media (max-width: 768px) {
-    body.site-theme .services-preview .service-card--automation,
-    body.site-theme .services-preview .service-card--automation .service-content,
-    body.site-theme .services-preview .service-card--automation .service-title,
-    body.site-theme .services-preview .service-card--automation .service-description {
-        transform: none !important;
-        left: auto !important;
-        right: auto !important;
-        margin-left: auto !important;
-        margin-right: auto !important;
-        text-align: center !important;
-    }
-
-    /* Mobile-Fix: erste Dienstleistungsbox gleich breit wie die restlichen Boxen */
-    body.site-theme .services-preview .service-card--automation {
+    /* Mobile-Fix: alle Home-Dienstleistungsboxen exakt gleich */
+    body.site-theme .services-preview .service-card {
         display: block !important;
         width: 100% !important;
         max-width: none !important;
         min-width: 0 !important;
-        align-self: stretch !important;
+        padding: 30px !important;
     }
 
-    body.site-theme .services-preview .service-card--automation .service-content {
+    body.site-theme .services-preview .service-card .service-content {
         display: block !important;
         width: 100% !important;
         max-width: none !important;
+        margin: 0 !important;
+        text-align: center !important;
     }
 }
